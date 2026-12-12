@@ -1,0 +1,12 @@
+open terminal 
+type - cd ML-Service - Enter
+type when run for first time - pip install requirements.txt
+after installation of libraries 
+type python -m uvicorn app:app --reload in same terminal 
+
+after that backend run successfully 
+
+then open frontend file and run index.html file 
+
+**insure that we use API key for project so only 20 photos for prediction is allowed
+if cross the limite you should pay for 0.002 dollar for each image**

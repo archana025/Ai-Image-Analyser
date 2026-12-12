@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Image Analyser</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Image Analyser</h1>
+
+        <p class="subtitle">
+            Upload an image to check whether it is likely
+            AI-generated or real.
+        </p>
+
+
+        <!-- Upload Area -->
+
+        <div class="upload-box">
+
+            <div class="upload-icon">
+                📁
+            </div>
+
+            <h2>Upload Image</h2>
+
+            <p>
+                JPG, PNG or WEBP
+            </p>
+
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/jpeg,image/png,image/webp"
+            >
+
+            <label for="imageInput" class="browse-btn">
+                Browse Image
+            </label>
+
+        </div>
+
+
+        <!-- Image Preview -->
+
+        <div
+            id="previewContainer"
+            class="preview-container hidden"
+        >
+
+            <img
+                id="preview"
+                src=""
+                alt="Image Preview"
+            >
+
+        </div>
+
+
+        <!-- Analyze Button -->
+
+        <button
+            id="analyzeBtn"
+            class="analyze-btn"
+            disabled
+        >
+            Analyze Image
+        </button>
+
+
+        <!-- Loading -->
+
+        <div
+            id="loading"
+            class="loading hidden"
+        >
+            Analyzing image...
+        </div>
+
+
+        <!-- Result -->
+
+        <div
+            id="result"
+            class="result hidden"
+        >
+
+            <h2 id="resultTitle">
+                Result
+            </h2>
+
+            <div class="probability">
+
+                <div class="probability-header">
+                    <span>AI Probability</span>
+                    <span id="aiProbability">
+                        0%
+                    </span>
+                </div>
+
+                <div class="progress">
+                    <div
+                        id="aiBar"
+                        class="progress-bar"
+                    ></div>
+                </div>
+
+            </div>
+
+
+            <div class="probability">
+
+                <div class="probability-header">
+                    <span>Real Probability</span>
+                    <span id="realProbability">
+                        0%
+                    </span>
+                </div>
+
+                <div class="progress">
+                    <div
+                        id="realBar"
+                        class="progress-bar"
+                    ></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
